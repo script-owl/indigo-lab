@@ -8,7 +8,7 @@
     "dev": "next dev -H 127.0.0.1",
     "build": "next build",
     "lint": "eslint app",
-    "check": "tsc --noEmit"
+    "check": "next typegen && tsc --noEmit"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
