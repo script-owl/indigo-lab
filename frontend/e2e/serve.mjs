@@ -4,6 +4,9 @@ import { extname } from "node:path";
 
 // Serve the same static export as Vercel without exposing the workspace.
 const types = {
+  ".svg": "image/svg+xml",
+  ".json": "application/json",
+  ".txt": "text/plain",
   ".js": "text/javascript",
   ".css": "text/css",
   ".html": "text/html; charset=utf-8",
@@ -11,13 +14,18 @@ const types = {
 createServer(async (req, res) => {
   const path = req.url.split("?")[0];
   if (
-    (path !== "/" && !/^\/_next\/static\/[\w./-]+$/.test(path)) ||
+    (path !== "/" &&
+      path !== "/nft/" &&
+      path !== "/architecture/" &&
+      !/^\/_next\/static\/[\w./-]+$/.test(path) &&
+      !/^\/collection\/\d+\.(svg|json)$/.test(path) &&
+      !/^\/((nft|architecture)\/)?[\w.-]+\.txt$/.test(path)) ||
     path.includes("..")
   ) {
     res.writeHead(404).end();
     return;
   }
-  const file = path === "/" ? "/index.html" : path;
+  const file = path.endsWith("/") ? path + "index.html" : path;
   try {
     const data = await readFile("out" + file);
     res

@@ -17,6 +17,9 @@ importers:
       '@openzeppelin/contracts':
         specifier: ^5.6.1
         version: 5.6.1
+      '@types/node':
+        specifier: 24.19.5
+        version: 24.19.5
       hardhat:
         specifier: 3.25.0
         version: 3.25.0

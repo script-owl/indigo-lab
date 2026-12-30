@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="sky" cy="72%" r="74%">
+    <stop stop-color="#fa68de"/><stop offset=".46" stop-color="#831066"/><stop offset="1" stop-color="#1b092b"/>
+  </radialGradient>
+  <linearGradient id="silk" x2="95%" y2="100%">
+    <stop stop-color="#ffdfbc"/><stop offset=".42" stop-color="#fa68de"/><stop offset=".72" stop-color="white"/><stop offset="1" stop-color="#fa68de"/>
+  </linearGradient>
+  <radialGradient id="orb" cx="70%" cy="74%" r="82%">
+    <stop stop-color="#1b092b"/><stop offset=".62" stop-color="#831066"/><stop offset=".91" stop-color="#fa68de"/><stop offset="1" stop-color="#ffdfbc"/>
+  </radialGradient>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+  <g id="curve"><circle cx="87" r="127"/></g>
+  <g id="sculpture" fill="none" stroke="url(#silk)" stroke-linejoin="round"><use href="#curve" transform="rotate(52.0) scale(1.000)"/>
+<use href="#curve" transform="rotate(64.0) scale(0.987)"/>
+<use href="#curve" transform="rotate(76.0) scale(0.974)"/>
+<use href="#curve" transform="rotate(88.0) scale(0.961)"/>
+<use href="#curve" transform="rotate(100.0) scale(0.949)"/>
+<use href="#curve" transform="rotate(112.0) scale(0.936)"/>
+<use href="#curve" transform="rotate(124.0) scale(0.923)"/>
+<use href="#curve" transform="rotate(136.0) scale(0.910)"/>
+<use href="#curve" transform="rotate(148.0) scale(0.897)"/>
+<use href="#curve" transform="rotate(160.0) scale(0.884)"/>
+<use href="#curve" transform="rotate(172.0) scale(0.871)"/>
+<use href="#curve" transform="rotate(184.0) scale(0.859)"/>
+<use href="#curve" transform="rotate(196.0) scale(0.846)"/>
+<use href="#curve" transform="rotate(208.0) scale(0.833)"/>
+<use href="#curve" transform="rotate(220.0) scale(0.820)"/>
+<use href="#curve" transform="rotate(232.0) scale(0.807)"/>
+<use href="#curve" transform="rotate(244.0) scale(0.794)"/>
+<use href="#curve" transform="rotate(256.0) scale(0.781)"/>
+<use href="#curve" transform="rotate(268.0) scale(0.769)"/>
+<use href="#curve" transform="rotate(280.0) scale(0.756)"/>
+<use href="#curve" transform="rotate(292.0) scale(0.743)"/>
+<use href="#curve" transform="rotate(304.0) scale(0.730)"/>
+<use href="#curve" transform="rotate(316.0) scale(0.717)"/>
+<use href="#curve" transform="rotate(328.0) scale(0.704)"/>
+<use href="#curve" transform="rotate(340.0) scale(0.691)"/>
+<use href="#curve" transform="rotate(352.0) scale(0.679)"/>
+<use href="#curve" transform="rotate(364.0) scale(0.666)"/>
+<use href="#curve" transform="rotate(376.0) scale(0.653)"/>
+<use href="#curve" transform="rotate(388.0) scale(0.640)"/>
+<use href="#curve" transform="rotate(400.0) scale(0.627)"/>
+<use href="#curve" transform="rotate(412.0) scale(0.614)"/>
+<use href="#curve" transform="rotate(424.0) scale(0.601)"/>
+<use href="#curve" transform="rotate(436.0) scale(0.589)"/>
+<use href="#curve" transform="rotate(448.0) scale(0.576)"/>
+<use href="#curve" transform="rotate(460.0) scale(0.563)"/>
+<use href="#curve" transform="rotate(472.0) scale(0.550)"/></g>
+  <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".65" fill="white"/></pattern>
+</defs>
+<rect width="600" height="600" fill="url(#sky)"/>
+<g fill="#ffdfbc"><circle cx="193" cy="287" r="0.91"/>
+<circle cx="277" cy="73" r="0.31"/>
+<circle cx="582" cy="250" r="1.57"/>
+<circle cx="400" cy="20" r="1.59"/>
+<circle cx="439" cy="367" r="0.32"/>
+<circle cx="267" cy="71" r="1.52"/>
+<circle cx="368" cy="83" r="0.36"/>
+<circle cx="428" cy="344" r="0.35"/>
+<circle cx="117" cy="48" r="0.48"/>
+<circle cx="294" cy="132" r="0.30"/>
+<circle cx="590" cy="463" r="0.49"/>
+<circle cx="420" cy="107" r="0.30"/>
+<circle cx="265" cy="30" r="0.32"/>
+<circle cx="239" cy="74" r="0.63"/>
+<circle cx="402" cy="204" r="0.50"/>
+<circle cx="399" cy="119" r="1.23"/>
+<circle cx="307" cy="177" r="0.40"/>
+<circle cx="67" cy="156" r="0.31"/>
+<circle cx="532" cy="219" r="0.96"/>
+<circle cx="263" cy="320" r="0.48"/>
+<circle cx="212" cy="200" r="1.47"/>
+<circle cx="19" cy="307" r="0.30"/>
+<circle cx="565" cy="386" r="0.30"/>
+<circle cx="36" cy="318" r="0.30"/>
+<circle cx="157" cy="408" r="1.40"/>
+<circle cx="135" cy="232" r="0.34"/>
+<circle cx="81" cy="274" r="0.97"/>
+<circle cx="0" cy="85" r="0.30"/>
+<circle cx="552" cy="370" r="0.61"/>
+<circle cx="132" cy="161" r="1.54"/>
+<circle cx="316" cy="185" r="0.40"/>
+<circle cx="62" cy="417" r="1.55"/>
+<circle cx="72" cy="469" r="0.57"/>
+<circle cx="241" cy="274" r="0.30"/>
+<circle cx="143" cy="49" r="0.31"/>
+<circle cx="183" cy="64" r="0.32"/>
+<circle cx="253" cy="153" r="0.57"/>
+<circle cx="139" cy="234" r="0.68"/>
+<circle cx="118" cy="387" r="0.30"/>
+<circle cx="320" cy="200" r="0.30"/>
+<circle cx="214" cy="21" r="0.33"/>
+<circle cx="467" cy="376" r="1.66"/>
+<circle cx="309" cy="276" r="0.32"/>
+<circle cx="221" cy="194" r="0.61"/>
+<circle cx="539" cy="349" r="0.81"/>
+<circle cx="172" cy="111" r="0.45"/>
+<circle cx="552" cy="88" r="1.02"/>
+<circle cx="196" cy="290" r="0.45"/>
+<circle cx="189" cy="144" r="0.36"/>
+<circle cx="469" cy="24" r="1.03"/>
+<circle cx="535" cy="381" r="0.85"/>
+<circle cx="544" cy="110" r="0.30"/>
+<circle cx="395" cy="391" r="1.15"/>
+<circle cx="559" cy="178" r="0.30"/>
+<circle cx="269" cy="262" r="0.30"/>
+<circle cx="424" cy="343" r="0.31"/>
+<circle cx="268" cy="276" r="1.53"/>
+<circle cx="394" cy="390" r="1.21"/>
+<circle cx="455" cy="9" r="1.18"/>
+<circle cx="158" cy="64" r="0.46"/>
+<circle cx="211" cy="181" r="0.37"/>
+<circle cx="134" cy="404" r="0.38"/>
+<circle cx="575" cy="191" r="1.30"/>
+<circle cx="281" cy="109" r="0.30"/>
+<circle cx="546" cy="463" r="0.33"/>
+<circle cx="481" cy="311" r="0.37"/>
+<circle cx="547" cy="467" r="0.32"/>
+<circle cx="381" cy="1" r="0.30"/>
+<circle cx="356" cy="174" r="1.21"/>
+<circle cx="436" cy="327" r="1.56"/>
+<circle cx="459" cy="385" r="0.95"/>
+<circle cx="375" cy="42" r="0.39"/>
+<circle cx="441" cy="4" r="0.30"/>
+<circle cx="561" cy="47" r="0.61"/>
+<circle cx="319" cy="430" r="0.32"/>
+<circle cx="369" cy="59" r="0.30"/>
+<circle cx="98" cy="220" r="0.82"/>
+<circle cx="197" cy="252" r="0.33"/>
+<circle cx="52" cy="247" r="1.25"/>
+<circle cx="213" cy="59" r="0.47"/></g>
+<g transform="translate(300 263)">
+  <circle r="239" fill="none" stroke="#ffdfbc" opacity=".45" stroke-dasharray="1 9"/>
+  <use href="#sculpture" stroke-width="5" filter="url(#blur)" opacity=".42"/>
+  <use href="#sculpture" stroke-width="1.6"/>
+  <circle r="28" fill="#ffdfbc" filter="url(#blur)"/>
+  <circle r="24" fill="url(#orb)" stroke="#ffdfbc" stroke-width="2"/>
+  <g transform="rotate(292)" fill="#ffdfbc"><circle cy="-239" r="5"/><circle cy="239" r="3"/></g>
+</g>
+<polygon points="0,600 0,397
+15,388
+30,410
+45,412
+60,409
+75,415
+90,420
+105,431
+120,421
+135,444
+150,445
+165,449
+180,449
+195,452
+210,456
+225,461
+240,466
+255,475
+270,465
+285,467
+300,470
+315,470
+330,458
+345,451
+360,436
+375,431
+390,437
+405,435
+420,432
+435,430
+450,428
+465,427
+480,433
+495,430
+510,429
+525,423
+540,434
+555,432
+570,423
+585,431
+600,439 600,600" fill="#1b092b" opacity="0.4" stroke="#fa68de" stroke-width="0.8"/>
+<polygon points="0,600 0,431
+15,429
+30,433
+45,457
+60,443
+75,450
+90,476
+105,466
+120,470
+135,495
+150,500
+165,505
+180,499
+195,500
+210,503
+225,506
+240,500
+255,487
+270,484
+285,483
+300,496
+315,491
+330,487
+345,466
+360,466
+375,460
+390,463
+405,472
+420,460
+435,462
+450,469
+465,485
+480,466
+495,481
+510,479
+525,469
+540,478
+555,470
+570,459
+585,475
+600,463 600,600" fill="#1b092b" opacity="0.6000000000000001" stroke="#fa68de" stroke-width="0.8"/>
+<polygon points="0,600 0,471
+15,476
+30,503
+45,510
+60,501
+75,517
+90,506
+105,516
+120,529
+135,527
+150,534
+165,517
+180,524
+195,526
+210,513
+225,510
+240,518
+255,518
+270,520
+285,510
+300,525
+315,505
+330,512
+345,507
+360,521
+375,512
+390,529
+405,516
+420,525
+435,514
+450,518
+465,523
+480,532
+495,520
+510,520
+525,506
+540,509
+555,504
+570,498
+585,491
+600,472 600,600" fill="#1b092b" opacity="0.8" stroke="#fa68de" stroke-width="0.8"/>
+<polygon points="0,600 0,540
+15,537
+30,550
+45,539
+60,542
+75,552
+90,543
+105,557
+120,557
+135,554
+150,545
+165,544
+180,541
+195,540
+210,547
+225,532
+240,535
+255,536
+270,551
+285,548
+300,563
+315,565
+330,557
+345,576
+360,576
+375,562
+390,568
+405,574
+420,579
+435,563
+450,569
+465,561
+480,552
+495,536
+510,540
+525,534
+540,535
+555,519
+570,513
+585,513
+600,496 600,600" fill="#1b092b" opacity="1" stroke="#fa68de" stroke-width="0.8"/>
+<rect width="600" height="600" fill="url(#grain)" opacity=".19"/>
+</svg>

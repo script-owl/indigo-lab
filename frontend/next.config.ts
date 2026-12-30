@@ -1,1 +1,5 @@
-export default {output:'export' as const,devIndicators:false as const}
+export default {
+  output: "export" as const,
+  devIndicators: false as const,
+  trailingSlash: true,
+};

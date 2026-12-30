@@ -1,10 +1,11 @@
 {
   "name": "indigo-lab",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "packageManager": "pnpm@11.25.0",
   "scripts": {
-    "test": "pnpm --filter blockchain test && pnpm --filter frontend test"
+    "generate:nfts": "node scripts/generate-nfts.mjs",
+    "test": "node --test scripts/generate-nfts.test.mjs && pnpm --filter blockchain test && pnpm --filter frontend test"
   },
   "devDependencies": {"prettier":"^3.10.3"}
 }

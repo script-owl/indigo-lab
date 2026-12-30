@@ -1,4 +1,24 @@
 @import "tailwindcss";
+.lab-nav {
+  display: flex;
+  gap: clamp(16px, 4vw, 36px);
+  border-bottom: 1px solid #302d45;
+  margin-bottom: 24px;
+}
+.lab-nav a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(13px, 3vw, 15px);
+  padding: 12px 2px;
+  color: #b3b0c9;
+  border-bottom: 2px solid transparent;
+}
+.lab-nav a:hover,
+.lab-nav a[aria-current] {
+  color: #eeeaff;
+  border-color: #a48bff;
+}
 body {
   background: #0b0b15;
   color: #faf9ff;
