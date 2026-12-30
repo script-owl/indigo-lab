@@ -1,0 +1,10 @@
+{
+  "name": "indigo-lab",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "test": "pnpm --filter blockchain test && pnpm --filter frontend test"
+  },
+  "devDependencies": {"prettier":"^3.10.3"}
+}
