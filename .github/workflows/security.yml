@@ -1,0 +1,19 @@
+name: Repository safeguards
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  repository-safety:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Reject local credentials and generated state
+        shell: bash
+        run: |
+          if git ls-files | grep -Ev '\.env(\.[^/]+)?\.example$' | grep -Eq '(^|/)(\.env($|\.)|\.vercel/|\.local-chain/|secrets/|wallets/|keystore/|credentials\.json$|[^/]+\.(key|pem|p12)$)'; then
+            echo "::error::A local credentials or state path is tracked. Check the index against .gitignore."
+            exit 1
+          fi
