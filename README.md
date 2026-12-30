@@ -44,7 +44,21 @@ CINDT has no monetary value. No wallet, secrets or public network are needed. Ke
 
 Anyone on the simulated chain can mint to themselves. At the uint256 supply limit, further positive minting fails until reset. This intentional demonstration of unrestricted issuance is covered by a regression test. The contract has not been independently audited.
 
+## Deployment workflow
+
+Push changes to `develop` to update the private Vercel Preview. Merge a reviewed release into `main` to update production. Both environments require Vercel authentication and serve the static simulation from `frontend/out`.
+
 ## Verification
+
+The `verify` job runs on pushes, pull requests and manual dispatch. It checks formatting, coverage, types, lint, the static build and Chromium on desktop and mobile. CodeQL uses GitHub's default setup for Actions and JavaScript/TypeScript. It does not analyze Solidity.
+
+To run [browser tests](frontend/e2e/demo.spec.mjs) locally, build the export and let Playwright start its own server on loopback port 4173.
+
+```sh
+pnpm --filter frontend exec playwright install chromium --only-shell
+pnpm --filter frontend build
+pnpm --filter frontend e2e
+```
 
 Run `pnpm test` from the root without starting either server.
 
