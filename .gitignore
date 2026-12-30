@@ -6,6 +6,8 @@ AGENTS.md
 /README.local.md
 
 # Packages and build outputs
+test-results/
+playwright-report/
 frontend/next-env.d.ts
 node_modules/
 dist/
