@@ -28,6 +28,10 @@ jobs:
         run: pnpm exec prettier --check frontend/app frontend/test frontend/e2e frontend/playwright.config.mjs blockchain/scripts blockchain/hardhat.config.ts
       - name: Solidity tests and coverage
         run: pnpm --filter blockchain exec hardhat test --coverage
+      - name: Collection generator tests
+        run: node --test scripts/generate-nfts.test.mjs
+      - name: Local contracts integration
+        run: pnpm --filter blockchain exec hardhat run scripts/check-lab.ts
       - name: Simulation tests and coverage
         run: pnpm --filter frontend exec node --experimental-test-coverage --test test/*.test.mjs
       - run: pnpm --filter frontend check

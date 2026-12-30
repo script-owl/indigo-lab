@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Iris Orbit",
+    "image": "/collection/1.svg",
+    "description": "Indigo Lab #1 — Iris Orbit. A generative light sculpture above a mountain horizon."
+  },
+  {
+    "id": 2,
+    "name": "Solar Bloom",
+    "image": "/collection/2.svg",
+    "description": "Indigo Lab #2 — Solar Bloom. A generative light sculpture above a mountain horizon."
+  },
+  {
+    "id": 3,
+    "name": "Tidal Gate",
+    "image": "/collection/3.svg",
+    "description": "Indigo Lab #3 — Tidal Gate. A generative light sculpture above a mountain horizon."
+  },
+  {
+    "id": 4,
+    "name": "Rose Vortex",
+    "image": "/collection/4.svg",
+    "description": "Indigo Lab #4 — Rose Vortex. A generative light sculpture above a mountain horizon."
+  },
+  {
+    "id": 5,
+    "name": "Cobalt Halo",
+    "image": "/collection/5.svg",
+    "description": "Indigo Lab #5 — Cobalt Halo. A generative light sculpture above a mountain horizon."
+  },
+  {
+    "id": 6,
+    "name": "Amber Prism",
+    "image": "/collection/6.svg",
+    "description": "Indigo Lab #6 — Amber Prism. A generative light sculpture above a mountain horizon."
+  },
+  {
+    "id": 7,
+    "name": "Jade Flare",
+    "image": "/collection/7.svg",
+    "description": "Indigo Lab #7 — Jade Flare. A generative light sculpture above a mountain horizon."
+  },
+  {
+    "id": 8,
+    "name": "Lunar Echo",
+    "image": "/collection/8.svg",
+    "description": "Indigo Lab #8 — Lunar Echo. A generative light sculpture above a mountain horizon."
+  }
+]

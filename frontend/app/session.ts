@@ -1,3 +1,4 @@
+import type { Capture } from "./trace";
 export type State = { a: string; b: string };
 export const empty = { a: "0", b: "0" };
 export const local =
@@ -7,6 +8,7 @@ export async function execute(
   s: State,
   action: "mint" | "transfer" | "reset" | "read",
   value = "0",
+  capture?: Capture,
 ) {
   if (
     (action === "mint" || action === "transfer") &&
@@ -18,19 +20,31 @@ export async function execute(
     b = BigInt(s.b);
   if (action === "transfer" && n > a) throw Error("balance");
   if (action === "mint" && a + b + n >= 2n ** 256n) throw Error("limit");
+  capture?.validated();
   if (local) {
     const r = await fetch("http://127.0.0.1:8546/" + action + "/" + value, {
       method: "POST",
-      headers: { "X-Indigo": "1" },
+      headers: { "X-Indigo": capture ? "2" : "1" },
       signal: AbortSignal.timeout(10000),
     }).catch(() => null);
-    if (!r?.ok) throw Error("offline");
-    return (await r.json()) as State;
+    if (!r) throw Error("offline");
+    const body = await r.json().catch(() => null);
+    if (capture && body?.trace) capture.remote(body.trace);
+    const data = body?.data ?? body;
+    if (!r.ok || typeof data?.a !== "string" || typeof data?.b !== "string")
+      throw Error("offline");
+    capture?.updating();
+    return data as State;
   }
-  if (action === "reset") return empty;
-  if (action === "read") return s;
-  return {
-    a: String(action === "mint" ? a + n : a - n),
-    b: String(action === "mint" ? b : b + n),
-  };
+  const result =
+    action === "reset"
+      ? empty
+      : action === "read"
+        ? s
+        : {
+            a: String(action === "mint" ? a + n : a - n),
+            b: String(action === "mint" ? b : b + n),
+          };
+  capture?.updating();
+  return result;
 }

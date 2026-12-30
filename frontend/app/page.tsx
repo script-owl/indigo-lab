@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
 import {
-  Layers,
   RotateCcw,
   ArrowUpRight,
   Plus,
@@ -10,80 +9,49 @@ import {
 } from "lucide-react";
 import { local, empty, execute } from "./session";
 import { copy } from "./copy";
+import { useLanguage, useLab } from "./language";
 export default function Page() {
-  const [language, choose] = useState<"fr" | "en">("fr");
-  const t = copy[language];
-  useEffect(() => {
-    try {
-      if (localStorage.getItem("indigo-language") === "en") {
-        const frame = requestAnimationFrame(() => choose("en"));
-        return () => cancelAnimationFrame(frame);
-      }
-    } catch {}
-  }, []);
-  useEffect(() => {
-    document.documentElement.lang = language;
-    document.title = t.title;
-  }, [language, t]);
-  const [s, set] = useState(empty),
-    [v, input] = useState(""),
+  const language = useLanguage(),
+    t = copy[language];
+  const {
+    recorder,
+    balances: [s, set],
+    activity: [events, log],
+  } = useLab();
+  const [v, input] = useState(""),
     [busy, wait] = useState(local),
-    [msg, say] = useState(""),
-    [events, log] = useState<{ action: "mint" | "transfer"; amount: string }[]>(
-      [],
-    );
+    [msg, say] = useState("");
   useEffect(() => {
     if (local)
       execute(empty, "read")
         .then(set)
         .catch((e) => say(e.message))
         .finally(() => wait(false));
-  }, []);
+  }, [set]);
   async function act(action: "mint" | "transfer" | "reset") {
-    if (action !== "reset" && !/^[1-9][0-9]{0,77}$/.test(v)) {
-      say("invalid");
-      return;
-    }
+    const capture = recorder.begin(action, action === "reset" ? "" : v, s);
     wait(true);
     try {
-      const result = await execute(s, action, action === "reset" ? "0" : v);
+      const result = await execute(
+        s,
+        action,
+        action === "reset" ? "0" : v,
+        capture,
+      );
       set(result);
+      capture?.finish(result);
       input("");
       say(action === "reset" ? "resetDone" : "");
       log(action === "reset" ? [] : [{ action, amount: v }, ...events]);
     } catch (e) {
+      capture?.fail((e as Error).message);
       say((e as Error).message);
     } finally {
       wait(false);
     }
   }
   return (
-    <main>
-      <header>
-        <strong className="flex items-center gap-3">
-          <Layers color="#a898ff" />
-          Indigo Lab
-        </strong>
-        <small>●　{local ? t.network : t.demo}</small>
-        <div className="languages">
-          {(["fr", "en"] as const).map((code) => (
-            <button
-              key={code}
-              lang={code}
-              aria-label={code === "fr" ? "Français" : "English"}
-              aria-pressed={language === code}
-              onClick={() => {
-                choose(code);
-                try {
-                  localStorage.setItem("indigo-language", code);
-                } catch {}
-              }}
-            >
-              {code.toUpperCase()}
-            </button>
-          ))}
-        </div>
-      </header>
+    <>
       <section className="hero">
         <div>
           <label>{t.lab}　 /　 ERC-20</label>
@@ -172,9 +140,6 @@ export default function Page() {
           <p>{t.none}</p>
         )}
       </article>
-      <footer>
-        Indigo Lab　 /　 {local ? t.chain : t.memory}　 /　 {t.value}
-      </footer>
-    </main>
+    </>
   );
 }
